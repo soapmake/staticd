@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="ROBOTS" content="NOINDEX, FOLLOW" />
+        <meta name="viewport" content="initial-scale=1,user-scalable=no,maximum-scale=1,width=device-width" />
+        <title>MDaemon Webmail</title>
+	    <link rel="shortcut icon" href="https://mail.a3000.com.tw/favicon.ico?v=d421574c3ec" type="image/x-icon" />
+	    <link rel="stylesheet" href="https://mail.a3000.com.tw/LookOut/pages/logon.css?v=d421574c3e" />
+        <script src="https://mail.a3000.com.tw/All/JavaScript/jquery-latest.js?v=d421574c3e"></script>
+        <script type="text/javascript">
+            var $WC = {
+                "lang": "tw",
+                "languages": ["en","ar","ca","zh","cs","da","uk","fi","fr","fc","de","gr","hu","id","it","ja","ko","nl","no","pl","pt","ro","ru","sr","sl","es","sv","tw","th","tr","vi",null],
+                "theme": "LookOut",
+                "link": "/WorldClient.dll",
+                "action": "/WorldClient.dll?View=Main"
+            };
+        </script>
+    </head>
+    <body class="loginBody">
+        <form action="https://mail.a3000.com.tw/WorldClient.dll?View=Main" autocomplete="off" target="_top" method="post" novalidate>
+            <table align="center" border="0" cellpadding="0" cellspacing="0" id="loginTable">
+	            <tr>
+		            <td align="center">
+			            <table border="0" cellpadding="0" cellspacing="0" class="innerTable">
+                            <thead>
+                                <tr>
+                                    <th colspan="2">
+                                        <div id="biglogo" align="center" class="customBranding" style="margin-top: 5px; margin-bottom: 5px;"><img src="https://mail.a3000.com.tw/Branding/Banner.png?ts=20220614005126" alt="MDaemon Webmail" /></div>
+                                    </th>
+                                </tr>
+                            </thead>
+                            <tfoot>
+                                                            <tr>
+                                    <th colspan="2" class="powered-by-mdaemon">
+                                        <img src="https://mail.a3000.com.tw/All/Images/Powered-MDaemon_transparent.png" />
+                                    </th>
+                                </tr>
+                            </tfoot>
+                                                        <tbody>
+                                <tr class="loginText">
+		                            <td valign="bottom" align="center" colspan="2">
+		                                                                    &nbsp;
+                                    		                            </td>
+	                            </tr>
+                                <tr>
+                                    <td colspan="2" class="help small-font">
+                                        <a href="http://www.altn.com/Software/MDaemon-Webmail-WorldClient/#Help" id="helpTranslation" target="_blank">使用說明</a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>&nbsp;</td>
+                                </tr>
+    			                <tr>
+					                <td style="width: 40%" align="right" valign="center"><b id="emailAddressTranslationString">郵件地址:</b></td>
+					                <td align="left" valign="top"><input class="loginInput" type="email" name="User" id="User" size="18" value="" autocomplete="off" /></td>
+				                </tr>
+				                <tr>
+					                <td align="right" valign="center"><b id="passwordTranslationString">密碼:</b></td>
+					                <td align="left" valign="top">
+                                        <input class="loginInput" type="password" name="Password" id="Password" autocomplete="off" size="18" autocomplete="off" /> 
+                                                                            </td>
+				                </tr>
+                                				                <tr>
+					                <td>&nbsp;</td>
+					                <td align="left" valign="top"><input class="loginButton" type="submit" name="Logon" id="Logon" value="登入" /></td>
+				                </tr>
+			                			                    <tr>
+			                        <td colspan="2">&nbsp;</td>
+			                    </tr>
+			                			                                                <tr>
+                                    <td align="right" valign="middle"><strong id="languageTranslationString">語言設定:</strong></td>
+                                    <td valign="top" align="left">
+                                        <select name="Lang" id="Lang">
+                                            <option value=""></option>
+                                                                                        <option value="en">English</option>
+                                                                                        <option value="ar">العربية</option>
+                                                                                        <option value="ca">Català</option>
+                                                                                        <option value="zh">中文</option>
+                                                                                        <option value="cs">Česky</option>
+                                                                                        <option value="da">Dansk</option>
+                                                                                        <option value="uk">English-UK</option>
+                                                                                        <option value="fi">Suomi</option>
+                                                                                        <option value="fr">Français</option>
+                                                                                        <option value="fc">Canadien français</option>
+                                                                                        <option value="de">Deutsch</option>
+                                                                                        <option value="gr">Ελληνικά</option>
+                                                                                        <option value="hu">Magyar</option>
+                                                                                        <option value="id">Bahasa Indonesia</option>
+                                                                                        <option value="it">Italiano</option>
+                                                                                        <option value="ja">日本語</option>
+                                                                                        <option value="ko">한글</option>
+                                                                                        <option value="nl">Nederlands</option>
+                                                                                        <option value="no">Norsk (bokmål)</option>
+                                                                                        <option value="pl">Polski</option>
+                                                                                        <option value="pt">Português</option>
+                                                                                        <option value="ro">Romana</option>
+                                                                                        <option value="ru">Русский</option>
+                                                                                        <option value="sr">Srpski</option>
+                                                                                        <option value="sl">Slovenščina</option>
+                                                                                        <option value="es">Español</option>
+                                                                                        <option value="sv">Svenska</option>
+                                                                                        <option value="tw">Taiwan</option>
+                                                                                        <option value="th">ไทย</option>
+                                                                                        <option value="tr">Türkçe</option>
+                                                                                        <option value="vi">Tiếng Việt</option>
+                                                                                    </select>
+                                        </td>
+                                </tr>
+                                                                                        <tr>
+                                    <td align="right" valign="middle"><strong id="themeTranslationString">佈景主題:</strong></td>
+                                    <td valign="top" align="left">
+		                                <select name="Theme" id="Theme">
+		                                <option value=""></option>
+		                                                                        <option value="Lite">Lite</option>
+                                                                                <option value="LookOut">LookOut</option>
+                                                                                <option value="Pro">Pro</option>
+                                                                                <option value="Standard">Standard</option>
+                                                                                <option value="WorldClient">WorldClient</option>
+                                        		                                </select>
+		                                </td>
+                                </tr>
+                                                            <tr>
+                                    <td colspan="2">&nbsp;</td>
+                                </tr>
+                            </tbody>
+			            </table>
+		            </td>
+
+	            </tr>
+            </table>
+        </form>
+        <br />
+        <div class="branding">
+	         <a href="http://www.altn.com/Software/MDaemon-Webmail-WorldClient/" target="_blank">MDaemon Webmail  &copy; 2022 MDaemon Technologies, Ltd.</a>
+        </div>
+                
+         	    <script src="https://mail.a3000.com.tw/LookOut/globals.min.js?v=d421574c3e"></script>
+        <script type="text/javascript" src="https://mail.a3000.com.tw/All/JavaScript/punycode.min.js?v=d421574c3e"></script>
+	    <script type="text/javascript" src="https://mail.a3000.com.tw/LookOut/JavaScript/logon.js?v=d421574c3e"></script>
+    </body>
+</html>
